@@ -1,0 +1,10 @@
+project_root: ".."
+random_seed: 42
+data:
+  train_csv: "../check point3/aqi_dataset/train_dataset_optimized.csv"
+  test_csv: "../check point3/aqi_dataset/test_dataset_optimized.csv"
+  sample_train_csv: "../Data/sample/train_dataset_optimized_sample.csv"
+  sample_test_csv: "../Data/sample/test_dataset_optimized_sample.csv"
+tscv:
+  n_splits: 5
+  gap: 1
